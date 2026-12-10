@@ -10,6 +10,13 @@
 
 This repository contains only the deliberately reduced public distribution of the **Iran Knowledge Atlas**. The canonical research model remains private.
 
+## Research progress
+
+- [Current public research progress and limitations](docs/RESEARCH-PROGRESS.md)
+- [Future research roadmap](https://aryakia.github.io/iran-knowledge-Atlas/future/#research-progress)
+
+The public showcase tracks research status separately from the embedded atlas release. Detailed request history, decision registers and implementation remain in the private canonical research repository.
+
 ## Project architecture
 
 This public repository is the **showcase and public distribution layer** for the Iran Knowledge Atlas research project.
